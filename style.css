@@ -1,0 +1,48 @@
+/* Basic page reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main page styling */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333333;
+  background-color: #f4f4f9;
+  padding: 20px;
+}
+
+/* Centered content container */
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+/* Headings and text */
+h1 {
+  color: #222222;
+  margin-bottom: 15px;
+}
+
+p {
+  margin-bottom: 15px;
+}
+
+/* Simple button style */
+.btn {
+  display: inline-block;
+  background-color: #0066cc;
+  color: #ffffff;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background-color: #004c99;
+}
